@@ -1,0 +1,9 @@
+html,body{margin:0;height:100%;overflow:hidden;background:#05040a;color:#eee;font:14px system-ui,sans-serif}
+canvas#c{display:block;width:100vw;height:100vh;touch-action:none;cursor:grab}
+#tip{position:fixed;display:none;pointer-events:none;background:#15121fee;border:1px solid #766a9c;border-radius:8px;padding:8px 12px;font-size:20px;white-space:nowrap}
+#tip small{display:block;font-size:12px;color:#b9a9e8}
+#hint{position:fixed;left:12px;bottom:10px;color:#8d86a5;font-size:12px}
+#list{position:fixed;inset:0 0 0 auto;width:min(440px,100%);box-sizing:border-box;overflow:auto;background:#0d0b16f5;padding:16px;display:none}
+#list input{width:100%;box-sizing:border-box;padding:9px;background:#1b1829;color:#fff;border:1px solid #554c75;border-radius:6px}
+#list h3{color:#ffb3c8;margin:18px 0 6px}#list div{padding:3px 0;font-size:15px}
+button{position:fixed;right:12px;bottom:10px;background:#1b1829;color:#fff;border:1px solid #554c75;border-radius:6px;padding:8px 12px;cursor:pointer;z-index:2}
